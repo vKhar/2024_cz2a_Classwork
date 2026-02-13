@@ -7,6 +7,7 @@ This repository contains notes, examples, and exercises for a 2-year computing c
 - Notes and exercises are organized into their respective folders, each focusing on a specific topic
 - Each folder is **self-contained** - all relevant files for a topic are within that folder
 - You do not need to scan or read files from other folders when working within a topic folder
+- The context is usually the file that is open in the editor, explicitly attached to context or mention in the prompt
 
 ## Topics Covered
 
